@@ -34,3 +34,19 @@
     2.4 Проверьте в меню «Пуск»
    
     <img src="../../HelpFile/media/image/FinInstGpt.png" width="600">
+
+3. Настройка связи (API и конфигурация)
+
+    3.1 Запустите установленное приложение
+
+    3.2 При первом запуске выберите авторизацию через **API-ключ**
+
+    3.3 Перейдите в настройки
+
+   <img src="../../HelpFile/media/image/settingsChatGPT.png">
+
+   3.4 Перешли раздел конфигурации
+
+   <img src="../../HelpFile/media/image/ChatGPTconfigurationsection.png">
+
+   3.5 

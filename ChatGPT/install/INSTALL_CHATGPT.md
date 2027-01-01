@@ -49,4 +49,6 @@
 
    <img src="../../HelpFile/media/image/ChatGPTconfigurationsection.png">
 
-   3.5 
+   3.5 Необходима строка "Файл конфигурации" и "Открыть"
+
+   <img src="../../HelpFile/media/image/withintheChatGPTconfigurationsection.png">
